@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="InventoryOrderSystem.API/InventoryOrderSystem.API.csproj" />
+  <Project Path="InventoryOrderSystem.Core/InventoryOrderSystem.Core.csproj" />
+</Solution>
